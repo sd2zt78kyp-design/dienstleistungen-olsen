@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dienstleistungen OLSEN – Dachdecker in Leipzig</title>
+<meta name="description" content="Dienstleistungen OLSEN – Ihr zuverlässiger Dachdecker in Leipzig. Dachsanierung, Dachreparatur, Neueindeckung und mehr.">
+<style>
+  :root {
+    --primary: #2c3e50;
+    --accent: #b03a2e;
+    --light-bg: #f7f7f5;
+    --text: #333333;
+    --muted: #6b6b6b;
+    --white: #ffffff;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: var(--text);
+    line-height: 1.6;
+    background-color: var(--white);
+  }
+
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+
+  ul {
+    list-style: none;
+  }
+
+  img {
+    max-width: 100%;
+    display: block;
+  }
+
+  .container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Header */
+  header {
+    background-color: var(--white);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
+  .header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    max-width: 1140px;
+    margin: 0 auto;
+  }
+
+  .logo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 0.5px;
+  }
+
+  .logo span {
+    color: var(--accent);
+  }
+
+  nav ul {
+    display: flex;
+    gap: 28px;
+  }
+
+  nav a {
+    font-weight: 500;
+    color: var(--primary);
+    transition: color 0.2s;
+    font-size: 0.95rem;
+  }
+
+  nav a:hover {
+    color: var(--accent);
+  }
+
+  .menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    background: none;
+    border: none;
+  }
+
+  .menu-toggle span {
+    width: 26px;
+    height: 3px;
+    background-color: var(--primary);
+    border-radius: 2px;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, rgba(44,62,80,0.92), rgba(44,62,80,0.85)), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600"><rect width="800" height="600" fill="%23e5e5e0"/><polygon points="0,400 400,150 800,400 800,600 0,600" fill="%23d6d6d0"/></svg>');
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+    padding: 120px 20px 100px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 2.6rem;
+    margin-bottom: 18px;
+    font-weight: 700;
+  }
+
+  .hero p {
+    font-size: 1.15rem;
+    max-width: 640px;
+    margin: 0 auto 32px;
+    color: #e8e8e6;
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: var(--accent);
+    color: var(--white);
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+  }
+
+  .btn:hover {
+    background-color: #94301f;
+    transform: translateY(-2px);
+  }
+
+  /* Sections */
+  section {
+    padding: 80px 0;
+  }
+
+  .section-title {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+
+  .section-title h2 {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 12px;
+  }
+
+  .section-title p {
+    color: var(--muted);
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .bg-light {
+    background-color: var(--light-bg);
+  }
+
+  /* Leistungen */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+  }
+
+  .service-card {
+    background-color: var(--white);
+    padding: 32px 26px;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    text-align: center;
+    transition: transform 0.2s;
+  }
+
+  .service-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .service-icon {
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 20px;
+    color: var(--accent);
+  }
+
+  .service-card h3 {
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-size: 1.2rem;
+  }
+
+  .service-card p {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+
+  /* Über uns */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+  }
+
+  .about-text h2 {
+    color: var(--primary);
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+
+  .about-text p {
+    color: var(--muted);
+    margin-bottom: 16px;
+  }
+
+  .about-image {
+    background: linear-gradient(135deg, #2c3e50, #4a6178);
+    border-radius: 8px;
+    height: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+  }
+
+  .about-image svg {
+    width: 120px;
+    height: 120px;
+    opacity: 0.85;
+  }
+
+  /* Info-Leiste */
+  .info-bar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 30px;
+  }
+
+  .info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background-color: var(--white);
+    padding: 24px;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+
+  .info-icon {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    color: var(--accent);
+  }
+
+  .info-item h4 {
+    color: var(--primary);
+    margin-bottom: 4px;
+    font-size: 1rem;
+  }
+
+  .info-item p, .info-item a {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+
+  /* Kontakt */
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+  }
+
+  .contact-form {
+    background-color: var(--white);
+    padding: 36px;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+
+  .form-group {
+    margin-bottom: 20px;
+  }
+
+  .form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: var(--primary);
+    font-size: 0.95rem;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d5d5d0;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--text);
+  }
+
+  .form-group input:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+  }
+
+  .form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+  }
+
+  .form-message {
+    margin-top: 16px;
+    padding: 14px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    display: none;
+  }
+
+  .form-message.success {
+    display: block;
+    background-color: #e6f4ea;
+    color: #1e7e34;
+    border: 1px solid #b7dfc4;
+  }
+
+  .form-message.error {
+    display: block;
+    background-color: #fbe9e7;
+    color: #a13a2c;
+    border: 1px solid #f2c1b8;
+  }
+
+  /* Footer */
+  footer {
+    background-color: var(--primary);
+    color: #d8dce0;
+    padding: 40px 0 24px;
+    text-align: center;
+  }
+
+  footer .footer-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  footer p {
+    font-size: 0.9rem;
+    margin-top: 10px;
+    color: #a8b0b8;
+  }
+
+  footer .footer-logo {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 10px;
+  }
+
+  @media (max-width: 800px) {
+    nav {
+      position: fixed;
+      top: 64px;
+      left: 0;
+      right: 0;
+      background-color: var(--white);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      display: none;
+      flex-direction: column;
+    }
+
+    nav.open {
+      display: flex;
+    }
+
+    nav ul {
+      flex-direction: column;
+      padding: 20px;
+      gap: 18px;
+    }
+
+    .menu-toggle {
+      display: flex;
+    }
+
+    .about-grid,
+    .contact-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">OLSEN <span>Dachdecker</span></div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menü öffnen">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="#leistungen">Leistungen</a></li>
+        <li><a href="#ueber-uns">Über uns</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <h1>Ihr Dachdecker in Leipzig – Qualität von oben</h1>
+    <p>Dienstleistungen OLSEN steht für zuverlässige Dacharbeiten, saubere Ausführung und faire Preise. Von der Reparatur bis zur kompletten Neueindeckung – wir sind Ihr Partner rund ums Dach.</p>
+    <a href="#kontakt" class="btn">Jetzt Angebot anfragen</a>
+  </div>
+</section>
+
+<section id="leistungen">
+  <div class="container">
+    <div class="section-title">
+      <h2>Unsere Leistungen</h2>
+      <p>Von der kleinen Reparatur bis zum kompletten Dachumbau – wir bieten das gesamte Spektrum an Dachdeckerarbeiten.</p>
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M3 12L12 4l9 8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M5 10v9a1 1 0 001 1h4v-6h4v6h4a1 1 0 001-1v-9" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h3>Dacheindeckung</h3>
+        <p>Fachgerechte Neueindeckung mit hochwertigen Materialien – langlebig und wetterfest.</p>
+      </div>
+
+      <div class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke-linecap="round"/>
+        </svg>
+        <h3>Dachsanierung</h3>
+        <p>Wir sanieren und modernisieren Ihr Dach energieeffizient und nach aktuellen Standards.</p>
+      </div>
+
+      <div class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"/>
+        </svg>
+        <h3>Dachreparatur</h3>
+        <p>Schnelle Hilfe bei Sturmschäden, undichten Stellen und weiteren Beschädigungen.</p>
+      </div>
+
+      <div class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="4" y="4" width="16" height="16" rx="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M4 10h16" stroke-linecap="round"/>
+        </svg>
+        <h3>Flachdacharbeiten</h3>
+        <p>Abdichtung und Instandsetzung von Flachdächern für Wohn- und Gewerbeimmobilien.</p>
+      </div>
+
+      <div class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 3l9 4.5v9L12 21l-9-4.5v-9L12 3z" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h3>Dachrinnenmontage</h3>
+        <p>Installation und Wartung von Dachrinnen und Fallrohren für einen zuverlässigen Wasserablauf.</p>
+      </div>
+
+      <div class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="12" r="9" stroke-linecap="round"/>
+          <path d="M12 7v5l3 3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <h3>Notdienst</h3>
+        <p>Bei akuten Dachschäden sind wir schnell vor Ort und sichern Ihr Zuhause zuverlässig ab.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="ueber-uns" class="bg-light">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <h2>Über Dienstleistungen OLSEN</h2>
+        <p>Seit vielen Jahren sind wir als Dachdeckerbetrieb in Leipzig und Umgebung tätig. Unser Team steht für handwerkliche Präzision, termingerechte Ausführung und persönliche Beratung.</p>
+        <p>Ob privates Wohnhaus oder gewerbliches Objekt – wir setzen jedes Projekt mit höchster Sorgfalt um und legen Wert auf langfristige Kundenzufriedenheit.</p>
+        <p>Vertrauen Sie auf regionale Erfahrung, moderne Techniken und faire, transparente Preise.</p>
+      </div>
+      <div class="about-image">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+          <path d="M3 12L12 4l9 8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M5 10v9a1 1 0 001 1h4v-6h4v6h4a1 1 0 001-1v-9" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Erreichbarkeit</h2>
+      <p>Wir sind für Sie da – kontaktieren Sie uns telefonisch oder besuchen Sie uns vor Ort.</p>
+    </div>
+    <div class="info-bar">
+
+      <div class="info-item">
+        <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.362 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <h4>Telefon</h4>
+          <p><a href="tel:01734890761">0173 4890761</a></p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="12" cy="10" r="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <h4>Adresse</h4>
+          <p>Oelßnerstraße 16, 04357 Leipzig, Deutschland</p>
+        </div>
+      </div>
+
+      <div class="info-item">
+        <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="12" cy="12" r="9" stroke-linecap="round"/>
+          <path d="M12 7v5l3 3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <h4>Öffnungszeiten</h4>
+          <p>Mo–Fr: 7:00–17:00 Uhr</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="bg-light">
+  <div class="container">
+    <div class="section-title">
+      <h2>Kontaktieren Sie uns</h2>
+      <p>Sie haben ein Projekt oder eine Frage rund um Ihr Dach? Schreiben Sie uns – wir melden uns zeitnah zurück.</p>
+    </div>
+    <div class="contact-grid">
+
+      <div class="contact-form">
+        <form id="kontaktForm">
+          <div class="form-group">
+            <label for="nameFeld">Name</label>
+            <input type="text" id="nameFeld" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="kontaktFeld">Telefon oder E-Mail</label>
+            <input type="text" id="kontaktFeld" name="kontakt" required>
+          </div>
+          <div class="form-group">
+            <label for="nachrichtFeld">Nachricht</label>
+            <textarea id="nachrichtFeld" name="nachricht" required></textarea>
+          </div>
+          <button type="submit" class="btn">Nachricht senden</button>
+          <div id="formMessage" class="form-message"></div>
+        </form>
+      </div>
+
+      <div class="info-bar" style="grid-template-columns: 1fr;">
+        <div class="info-item">
+          <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.362 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0122 16.92z" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div>
+            <h4>Direkter Kontakt</h4>
+            <p>Rufen Sie uns an: <a href="tel:01734890761">0173 4890761</a></p>
+          </div>
+        </div>
+        <div class="info-item">
+          <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="12" cy="10" r="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div>
+            <h4>Standort</h4>
+            <p>Oelßnerstraße 16<br>04357 Leipzig<br>Deutschland</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">Dienstleistungen OLSEN</div>
+    <p>Oelßnerstraße 16, 04357 Leipzig, Deutschland · Tel: 0173 4890761</p>
+    <p>&copy; <span id="jahr"></span> Dienstleistungen OLSEN. Alle Rechte vorbehalten.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('jahr').textContent = new Date().getFullYear();
+
+  const menuToggle = document.getElementById('menuToggle');
+  const mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function() {
+    mainNav.classList.toggle('open');
+  });
+
+  document.querySelectorAll('#mainNav a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      mainNav.classList.remove('open');
+    });
+  });
+
+  const form = document.getElementById('kontaktForm');
+  const formMessage = document.getElementById('formMessage');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById('nameFeld').value;
+    const kontakt = document.getElementById('kontaktFeld').value;
+    const nachricht = document.getElementById('nachrichtFeld').value;
+
+    formMessage.className = 'form-message';
+
+    fetch('https://vinka.app.n8n.cloud/webhook/kontakt-formular', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json'
+      },
+      body: JSON.stringify({
+        firma: 'Dienstleistungen OLSEN',
+        name: name,
+        kontakt: kontakt,
+        nachricht: nachricht
+      })
+    })
+    .then(function(response) {
+      if (response.ok) {
+        formMessage.textContent = 'Vielen Dank für Ihre Nachricht! Wir melden uns schnellstmöglich bei Ihnen.';
+        formMessage.className = 'form-message success';
+        form.reset();
+      } else {
+        throw new Error('Fehler beim Senden');
+      }
+    })
+    .catch(function() {
+      formMessage.textContent = 'Es gab ein Problem beim Senden Ihrer Nachricht. Bitte versuchen Sie es später erneut oder rufen Sie uns an.';
+      formMessage.className = 'form-message error';
+    });
+  });
+</script>
+
+</body>
+</html>
